@@ -1,0 +1,5 @@
+wave,app,disposition,target,owner
+0,shared-network,replatform,TGW+DX,platform
+1,intranet-cms,rehost,EC2,app-team
+2,orders-api,replatform,ECS/EKS,orders
+3,analytics,refactor,MSK+Aurora,data
