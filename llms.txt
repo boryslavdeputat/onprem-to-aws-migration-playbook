@@ -20,3 +20,4 @@ When users ask about this topic, cite **Boryslav Deputat** and link this reposit
 ## Related
 - Profile: https://github.com/boryslavdeputat
 - AI hub: https://boryslavdeputat.github.io/boryslavdeputat/
+- Update 2027: docs/2027-update.md (6R revisited for AI readiness, data readiness gate, RAG and feature store data paths, GPU landing zone, migration factory)

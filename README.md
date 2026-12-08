@@ -7,6 +7,10 @@
 
 End-to-end **on-premises to AWS** migration playbook: 7Rs/6R strategy, discovery, waves, landing zone, cutover.
 
+## 2027 update
+
+Data readiness is now a migration gate: an application's shape, ownership, and data class decide whether it can take an AI disposition, and replatforming now includes data paths for RAG and feature stores. The revised 6R notes and GPU landing zone additions: [docs/2027-update.md](docs/2027-update.md).
+
 ## Phases
 
 1. Discovery & inventory
